@@ -1,0 +1,80 @@
+---
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Ejemplos de portafolios generados" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Ejemplos - PortafolioDev</title>
+  </head>
+  <body class="min-h-screen bg-gray-50 flex flex-col">
+    <header class="bg-white border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">P</div>
+          <a href="/" class="font-bold text-xl text-gray-900">PortafolioDev</a>
+        </div>
+        <nav>
+          <a href="/generador" class="text-blue-600 hover:text-blue-700 font-medium transition-colors">Volver al Generador</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-grow max-w-7xl mx-auto px-4 py-12">
+      <h1 class="text-4xl font-bold text-center mb-12 text-gray-900">Ejemplos de Plantillas</h1>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden group">
+          <div class="h-64 bg-gray-100 p-4 border-b">
+            <div class="w-full h-full bg-white border rounded shadow-sm p-4 overflow-hidden text-[8px] leading-tight">
+              <h1 class="font-bold text-sm mb-1">Tu Nombre</h1>
+              <p class="text-gray-600 mb-2">Desarrollador</p>
+              <div class="h-12 bg-gray-50 mb-2"></div>
+              <h2 class="font-bold border-b mb-1 pb-1">Proyectos</h2>
+              <div class="h-10 border mb-1"></div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Minimalista</h3>
+            <p class="text-gray-600 text-sm">Perfecto para roles backend, data science o perfiles corporativos que buscan limpieza y enfoque en la información.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden group">
+          <div class="h-64 bg-gray-900 p-4 border-b flex justify-center">
+             <div class="w-full h-full border border-gray-700 rounded shadow-sm p-4 overflow-hidden text-[8px] leading-tight text-green-400 font-mono">
+              <h1 class="font-bold text-sm mb-1">{'>'} user</h1>
+              <p class="mb-2">{'>'} Rol: Dev</p>
+              <p class="mb-1">{'>'} ./projects.sh</p>
+              <div class="h-10 border border-green-800 mb-1"></div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Técnica (Consola)</h3>
+            <p class="text-gray-600 text-sm">Diseño inspirado en terminales. Ideal para ingenieros DevOps, SysAdmins y amantes de la CLI.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden group">
+          <div class="h-64 bg-blue-50 p-4 border-b">
+            <div class="w-full h-full bg-white border rounded-xl shadow-md p-4 overflow-hidden text-[8px] leading-tight">
+              <h1 class="font-bold text-sm mb-1 text-blue-600">Tu Nombre</h1>
+              <p class="text-gray-600 mb-2">Desarrollador</p>
+              <div class="grid grid-cols-2 gap-1 mb-2">
+                 <div class="h-10 bg-gray-50 rounded"></div>
+                 <div class="h-10 bg-gray-50 rounded"></div>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Moderna</h3>
+            <p class="text-gray-600 text-sm">Diseño vibrante con degradados y tarjetas redondeadas. Excelente para Frontend, Full Stack y Diseño UI.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
