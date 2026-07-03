@@ -40,3 +40,4 @@ Crear un portafolio desde cero puede ser abrumador. Elegir la tecnología, dise�
 
 ## Despliegue del código generado
 El archivo \`.zip\` descargado contiene un proyecto listo. Solo descomprímelo, súbelo a GitHub y conéctalo a Vercel, Netlify o Cloudflare Pages. El comando de compilación es \`npm run build\` y el directorio de salida es \`dist/\`.
+# Modificación de prueba
